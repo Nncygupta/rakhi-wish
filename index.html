@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rakshabandhan, Bhai</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #FFF6EB;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background: linear-gradient(to right, #E76F24, #7A1F2F);
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+        position: relative;
+    }
+    header h1 {
+        font-size: 2.5em;
+        margin: 0;
+    }
+    header p {
+        font-size: 1.2em;
+        margin-top: 10px;
+    }
+    section {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+    .blessing-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        margin: 10px 0;
+        text-align: center;
+    }
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 15px;
+    }
+    .gallery img {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .quiz-container {
+        background: #fff;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .quiz-container h3 {
+        text-align: center;
+    }
+    .quiz-container button {
+        background: #E76F24;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1em;
+    }
+    footer {
+        background-color: #7A1F2F;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Happy Rakshabandhan, Bhai ❤️</h1>
+    <p>Bhai, you’re my first friend and forever protector — today and always.</p>
+</header>
+
+<section>
+    <h2>💌 My Message to You</h2>
+    <p>You were my first hero, my partner in mischief, my secret-keeper. Today I tie this rakhi not just to your wrist, but to the promise that no matter how far life takes us, I’ll always be there for you.  
+    May your days be filled with courage, success, and the warmth of loved ones. Blessings, laughter, and a million small joys — always.</p>
+</section>
+
+<section>
+    <h2>🙏 My Blessings for You</h2>
+    <div class="blessing-card">💪 Health & Strength — May you stay healthy and strong.</div>
+    <div class="blessing-card">🚀 Success & Growth — May every goal be within your reach.</div>
+    <div class="blessing-card">😂 Happiness & Peace — May laughter fill your home.</div>
+    <div class="blessing-card">🌏 Adventure — May life always surprise you (good surprises!).</div>
+</section>
+
+<section>
+    <h2>📸 Our Memories & Sweets</h2>
+    <div class="gallery">
+        <img src="YOUR_IMAGE_URL_HERE" alt="Sister tying rakhi">
+        <img src="YOUR_IMAGE_URL_HERE" alt="Traditional Indian sweets">
+        <img src="YOUR_IMAGE_URL_HERE" alt="Childhood photo">
+        <img src="YOUR_IMAGE_URL_HERE" alt="Rakhi on a plate">
+    </div>
+</section>
+
+<section>
+    <h2>🎯 Rakhi Challenge — How Well Do You Know Me?</h2>
+    <div class="quiz-container">
+        <h3>Answer these fun questions!</h3>
+        <div id="quiz">
+            <p><b>1.</b> What’s my childhood nickname?</p>
+            <input type="text" id="q1">
+
+            <p><b>2.</b> Which snack can I not resist?  
+            <select id="q2">
+                <option value="">Select</option>
+                <option value="samosa">Samosa</option>
+                <option value="jalebi">Jalebi</option>
+                <option value="chaat">Chaat</option>
+                <option value="chocolate">Chocolate</option>
+            </select></p>
+
+            <p><b>3.</b> Where would I go for a mini vacation?</p>
+            <select id="q3">
+                <option value="">Select</option>
+                <option value="mountains">Mountains</option>
+                <option value="beach">Beach</option>
+                <option value="city">City</option>
+                <option value="food">Food Tour</option>
+            </select></p>
+
+            <button onclick="checkQuiz()">Submit</button>
+        </div>
+        <p id="result" style="font-weight:bold; margin-top:15px;"></p>
+    </div>
+</section>
+
+<footer>
+    With all my love — Your Sister ❤️ | Made for Rakshabandhan 2025
+</footer>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+    if(document.getElementById("q1").value.trim().toLowerCase() === "your nickname here") score++;
+    if(document.getElementById("q2").value === "jalebi") score++;
+    if(document.getElementById("q3").value === "mountains") score++;
+
+    let resultText = "";
+    if(score === 3) {
+        resultText = "🎉 Perfect! You truly know me, Bhai! Claim your free hug coupon.";
+    } else if(score === 2) {
+        resultText = "👍 Not bad! But I’ll still make you do a funny dare — sing my favorite song!";
+    } else {
+        resultText = "😂 You don’t know me well enough! Dare: Make me chai and call it ‘royal brew’!";
+    }
+    document.getElementById("result").innerText = resultText;
+}
+</script>
+
+</body>
+</html>
